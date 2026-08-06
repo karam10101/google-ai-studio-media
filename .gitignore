@@ -1,0 +1,23 @@
+# Never commit a key or anything derived from one
+config.json
+*.key
+.env
+
+# Build artifacts
+*.skill
+bundle/
+
+# Generated media
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.wav
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
